@@ -10,6 +10,9 @@ class TestCalculator(unittest.TestCase):
     def test_single_number_returns_its_value(self):
         self.assertEqual(add("1"), 1)
 
+    def test_two_comma_separated_numbers(self):
+        self.assertEqual(add("1,2"), 3)
+
 
 if __name__ == "__main__":
     unittest.main()
