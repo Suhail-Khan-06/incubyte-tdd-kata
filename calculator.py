@@ -1,2 +1,4 @@
 def add(numbers):
-    return int(numbers) if numbers else 0
+    if not numbers:
+        return 0
+    return sum(int(n) for n in numbers.split(","))
