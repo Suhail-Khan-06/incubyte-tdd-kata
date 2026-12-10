@@ -1,2 +1,2 @@
 def add(numbers):
-    return 0
+    return int(numbers) if numbers else 0
